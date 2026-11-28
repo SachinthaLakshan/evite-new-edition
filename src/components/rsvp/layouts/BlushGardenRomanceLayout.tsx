@@ -569,6 +569,17 @@ const BlushGardenRomanceLayout: React.FC<BlushGardenRomanceLayoutProps> = ({
               <span>{groomName}</span>
             </motion.h1>
 
+            <div className="cr-parents">
+              <p className="cr-parent">
+                <span className="cr-parent-role">Daughter of</span>
+                <span className="cr-parent-names">Mr. &amp; Mrs. Jayasinghe</span>
+              </p>
+              <p className="cr-parent">
+                <span className="cr-parent-role">Son of</span>
+                <span className="cr-parent-names">Mr. &amp; Mrs. Dissanayake</span>
+              </p>
+            </div>
+
             <FloralRule />
           </div>
 
