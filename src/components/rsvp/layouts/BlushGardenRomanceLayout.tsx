@@ -578,23 +578,21 @@ const BlushGardenRomanceLayout: React.FC<BlushGardenRomanceLayoutProps> = ({
             </p>
           ) : null}
 
-          {event.image_url ? (
-            <motion.div
-              initial={{ opacity: 0, scale: 0.96 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 1.1, delay: 0.15 }}
-              className="cr-portrait-wrap"
-            >
-              <span className="cr-sprig cr-sprig-left"><PortraitSprig /></span>
-              <div className="cr-portrait">
-                <img
-                  src={event.image_url}
-                  alt={`${brideName} and ${groomName}`}
-                />
-              </div>
-              <span className="cr-sprig cr-sprig-right"><PortraitSprig /></span>
-            </motion.div>
-          ) : null}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 1.1, delay: 0.15 }}
+            className="cr-portrait-wrap"
+          >
+            <span className="cr-sprig cr-sprig-left"><PortraitSprig /></span>
+            <div className="cr-portrait">
+              <img
+                src="/blush-garden-romance-assets/couple-image.png"
+                alt={`${brideName} and ${groomName}`}
+              />
+            </div>
+            <span className="cr-sprig cr-sprig-right"><PortraitSprig /></span>
+          </motion.div>
 
           <motion.div
             initial={{ opacity: 0, y: 16 }}
