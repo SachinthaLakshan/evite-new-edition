@@ -52,6 +52,11 @@
     --ring: 212.7 26.8% 83.9%;
   }
 
+  html {
+    color-scheme: only light;
+    background-color: #fbf6ef;
+  }
+
   * {
     @apply border-border;
   }

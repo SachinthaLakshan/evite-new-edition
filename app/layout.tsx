@@ -6,10 +6,12 @@ import { Providers } from "./providers";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { localBusinessJsonLd, organizationJsonLd, websiteJsonLd } from "@/lib/seo/json-ld";
 import { rootLayoutMetadata } from "@/lib/seo/metadata";
+import { viewport as siteViewport } from "./viewport";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = rootLayoutMetadata;
+export const viewport = siteViewport;
 
 export default function RootLayout({
   children,
@@ -17,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" style={{ colorScheme: "only light" }}>
       <head>
         <link
           href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@600&family=Parisienne&family=Send+Flowers&display=swap"
