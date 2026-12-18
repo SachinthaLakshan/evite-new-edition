@@ -3,6 +3,10 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "sonner";
 import { Providers } from "./providers";
+import {
+  GoogleTagManager,
+  GoogleTagManagerNoscript,
+} from "@/components/seo/GoogleTagManager";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { localBusinessJsonLd, organizationJsonLd, websiteJsonLd } from "@/lib/seo/json-ld";
 import { rootLayoutMetadata } from "@/lib/seo/metadata";
@@ -27,9 +31,11 @@ export default function RootLayout({
         />
       </head>
       <body className={inter.className}>
+        <GoogleTagManagerNoscript />
         <JsonLd
           data={[organizationJsonLd(), localBusinessJsonLd(), websiteJsonLd()]}
         />
+        <GoogleTagManager />
         <Providers>
           {children}
           <Toaster position="bottom-right" richColors />

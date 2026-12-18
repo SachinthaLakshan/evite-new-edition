@@ -39,7 +39,7 @@ export default function PrivacyPolicy() {
             </div>
             <div>
               <h1 className="text-3xl font-extrabold tracking-tight text-slate-900">Privacy Policy</h1>
-              <p className="text-sm text-slate-400 mt-1">Last Updated: June 21, 2026</p>
+              <p className="text-sm text-slate-400 mt-1">Last Updated: December 18, 2026</p>
             </div>
           </div>
 
@@ -56,6 +56,7 @@ export default function PrivacyPolicy() {
                 <li><strong>Event Data:</strong> Bride and Groom names, wedding dates, locations, event photos, agenda, and registry details.</li>
                 <li><strong>Planning Tools Data:</strong> Checklist items and their statuses, budget estimates, vendor details, and transaction histories.</li>
                 <li><strong>Guest Data:</strong> Attendee names, email addresses, RSVP selections, and contact numbers.</li>
+                <li><strong>Usage Data:</strong> Pages visited, device and browser type, approximate location, and referral source, collected through Google Analytics cookies.</li>
               </ul>
             </section>
 
@@ -67,13 +68,14 @@ export default function PrivacyPolicy() {
                 <li>To enable your guests to RSVP and receive coordination updates.</li>
                 <li>To run and synchronize your Wedding Checklist and Budget Calculator dashboard.</li>
                 <li>To communicate transactional emails, technical notices, and service upgrades.</li>
+                <li>To understand how visitors use the website and improve the product.</li>
               </ul>
             </section>
 
             <section className="space-y-3">
               <h2 className="text-xl font-bold text-slate-900">3. Information Sharing and Security</h2>
               <p>
-                We do not sell your personal information. We only share data with essential infrastructure providers (like Supabase for database hosting and Vercel for web hosting) to run the services. We implement strict security measures to protect your account information and wedding details from unauthorized access.
+                We do not sell your personal information. We only share data with essential infrastructure providers (like Supabase for database hosting, Vercel for web hosting, and Google Analytics for website usage measurement) to run the services. We implement strict security measures to protect your account information and wedding details from unauthorized access.
               </p>
             </section>
 
